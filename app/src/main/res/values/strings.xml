@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WallCraft</string>
+    <string name="live_wallpaper_title">WallCraft Live Video Wallpaper</string>
+    <string name="live_wallpaper_description">Display custom videos and animated GIFs as your interactive live wallpaper.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "WallCraft",
+  "description": "Set any picture, GIF, or video as your home screen and lock screen wallpaper with live preview and customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

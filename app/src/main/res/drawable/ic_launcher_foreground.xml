@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Smartphone Outline -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:pathData="M37,23 L71,23 A6,6 0 0,1 77,29 L77,79 A6,6 0 0,1 71,85 L37,85 A6,6 0 0,1 31,79 L31,29 A6,6 0 0,1 37,23 Z" />
+
+    <!-- Speaker / camera notch pill -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,26 L58,26 A1.5,1.5 0 0,1 58,29 L50,29 A1.5,1.5 0 0,1 50,26 Z" />
+
+    <!-- Screen Wallpaper Background (Sunset / Cosmic vibe inside phone) -->
+    <path
+        android:pathData="M34,31 L74,31 L74,77 L34,77 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="34"
+                android:startY="31"
+                android:endX="74"
+                android:endY="77"
+                android:type="linear">
+                <item android:color="#F43F5E" android:offset="0.0" />
+                <item android:color="#8B5CF6" android:offset="0.5" />
+                <item android:color="#06B6D4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sun / Moon inside wallpaper -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M54,37 A5,5 0 1,0 54,47 A5,5 0 1,0 54,37 Z" />
+
+    <!-- Mountain Peaks inside wallpaper -->
+    <path
+        android:fillColor="#312E81"
+        android:pathData="M34,77 L46,61 L54,70 L62,59 L74,77 Z" />
+
+    <!-- Play symbol in center denoting Video/GIF live media -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,50 L60,55 L51,60 Z" />
+
+    <!-- Glowing Magic Sparkles -->
+    <!-- Top-Right Sparkle -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M81,30 L82.5,35 L87.5,36.5 L82.5,38 L81,43 L79.5,38 L74.5,36.5 L79.5,35 Z" />
+
+    <!-- Bottom-Left Sparkle -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M26,67 L27.2,71 L31.2,72.2 L27.2,73.4 L26,77.4 L24.8,73.4 L20.8,72.2 L24.8,71 Z" />
+</vector>
